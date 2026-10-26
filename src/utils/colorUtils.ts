@@ -127,7 +127,7 @@ export function generateComboSvg(combo: WadaCombination): string {
   <rect x="${pad - 1}" y="${pad - 1}" width="${swatchAreaW + 2}" height="${swatchAreaH + 2}" fill="none" stroke="#1E1C1A" stroke-opacity="0.15" />
   ${rects}
   <text x="${pad}" y="${pad + swatchAreaH + 48}" fill="#1E1C1A" font-family="serif" font-size="22" font-weight="600">Vol. ${combo.volume} · No. ${combo.number} — ${combo.title.replace(/&/g, '&amp;')}</text>
-  <text x="${pad}" y="${pad + swatchAreaH + 78}" fill="#6E675F" font-family="sans-serif" font-size="14">${combo.titleJa}  |  ${combo.section.replace(/&/g, '&amp;')}  |  Sanzo Wada Dictionary of Color Combinations</text>
+  <text x="${pad}" y="${pad + swatchAreaH + 78}" fill="#6E675F" font-family="sans-serif" font-size="14">${combo.titleJa}  |  ${combo.section.replace(/&/g, '&amp;')}  |  Sanzo Wada Haishoku Sōkan Archive</text>
   <rect x="${width - pad - 36}" y="${pad + swatchAreaH + 30}" width="36" height="36" rx="3" fill="#B8332A" />
   <text x="${width - pad - 18}" y="${pad + swatchAreaH + 54}" fill="#FAF7F0" font-family="serif" font-size="15" text-anchor="middle" font-weight="700">和田</text>
 </svg>`;

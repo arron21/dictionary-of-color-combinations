@@ -248,14 +248,14 @@ export function App() {
               <div className="brand-eyebrow">
                 <span>SANZO WADA · 配色総鑑 (1933–1937)</span>
                 <span className="brand-eyebrow__sep">·</span>
-                <span>SEIGENSHA ARCHIVE</span>
+                <span>HISTORICAL COLOR RESEARCH ARCHIVE</span>
               </div>
               <h1 className="brand-title">
-                A Dictionary of Color Combinations{' '}
-                <span className="brand-title__vols">Vol. 1 &amp; Vol. 2</span>
+                Haishoku Sōkan: Color Harmony Archive{' '}
+                <span className="brand-title__vols">Series I &amp; II</span>
               </h1>
               <p className="brand-subtitle">
-                Interactive swatch archive of Japan’s most iconic color theory books — 450 curated palettes &amp; 171 traditional pigments with one-click HEX, RGB, CMYK &amp; CSS copy.
+                Independent open-source reference of Sanzo Wada’s historic 1930s Japanese color studies — 450 curated palettes &amp; 171 traditional and Ridgway pigments with one-click HEX, RGB, CMYK &amp; CSS copy.
               </p>
             </div>
           </div>
@@ -692,15 +692,32 @@ export function App() {
       <footer className="site-footer">
         <div className="site-footer__inner">
           <div className="site-footer__col">
-            <h4>配色総鑑 · A Dictionary of Color Combinations (Vol. 1 &amp; Vol. 2)</h4>
+            <h4>配色総鑑 · Sanzo Wada Historical Color Harmony Archive (1933–1937)</h4>
             <p>
-              Originally compiled by Japanese painter, costume designer, and color researcher{' '}
-              <strong>Sanzo Wada (和田三造, 1883–1967)</strong> between 1933 and 1937, and republished by Seigensha Art Publishing, Kyoto.
+              An independent, open-source educational tribute inspired by the historic Shōwa-era color studies{' '}
+              <em>Haishoku Sōkan (配色総鑑)</em> compiled by Japanese painter and color theorist{' '}
+              <strong>Sanzo Wada (和田三造, 1883–1967)</strong> and the 1912 pigment nomenclature of{' '}
+              <strong>Robert Ridgway</strong>.
+            </p>
+            <p className="site-footer__legal">
+              <strong>Legal &amp; Attribution Notice:</strong> Individual color values, hex coordinates, and historical 1912/1930s pigment names are factual data in the public domain. Volume 1 digital dataset adapted from{' '}
+              <a
+                href="https://github.com/mattdesl/dictionary-of-colour-combinations"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                dictionary-of-colour-combinations
+              </a>{' '}
+              (MIT License, Dain M. Blodorn Kim &amp; Matt DesLauriers). This project is an independent web tool and is{' '}
+              <strong>not affiliated with, endorsed by, or sponsored by Seigensha Art Publishing, Inc.</strong> (publishers of the modern print editions <em>A Dictionary of Color Combinations Vol. 1 &amp; Vol. 2</em>).
             </p>
           </div>
           <div className="site-footer__col site-footer__col--right">
             <p>
-              Click any color swatch or hex chip to copy immediately · Click any plate for WCAG contrast &amp; CSS/Tailwind/JSON/SVG export.
+              Click any color swatch or hex chip to copy immediately · Click any plate for WCAG 2.1 contrast &amp; CSS/Tailwind/JSON/SVG export.
+            </p>
+            <p className="site-footer__license-badge">
+              Source Code &amp; UI licensed under the MIT License
             </p>
           </div>
         </div>
